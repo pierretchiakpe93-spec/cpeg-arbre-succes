@@ -15,6 +15,9 @@ await build({
   format: 'iife',
   platform: 'browser',
   target: 'es2020',
+  define: {
+    __APP_VERSION__: JSON.stringify(process.env.APP_VERSION_CODE || '0'),
+  },
   outfile: 'gestion/app-update.js',
 });
 
